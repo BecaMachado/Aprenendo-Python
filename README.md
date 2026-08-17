@@ -1,4 +1,6 @@
-# Aprenendo-Python :snake:
+# Aprenendo-Python 
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
 Repositório destinado às aulas de Python da Faculdade de Ciencia de Dados
 Aqui serão inseridos os desafios praticados durante o aprendizado de Python. 
 
@@ -9,7 +11,7 @@ Solicitar o nome ao usuário e exibir uma mensagem de boas vindas ao nome inseri
 Solicitar separadamente os dados da data de nascimneto do usuário e exibir formatado como data.
 EXTRA: Realizei o calculo para informar a possível data de nascimento também.
 
-##Desafio 3
+## Desafio 3
 Pedir ao usuário e tentar realizar a soma dos mesmos.
 OBS: Não havia sido ensinado a conversão, o desafio seria pesquisar na internet e realizar o cálculo através da pesquisa realziada
 
